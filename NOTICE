@@ -5,8 +5,9 @@ This package contains a source transformer and modification context derived from
   kimi-k3-in-c
   Copyright 2026 the kimi-k3-in-c authors
 
-The upstream project and this derivative portability work are distributed under the
-Apache License, Version 2.0. The transformer applies prominent macOS portability changes
+The original macOS port contributions are distributed under the MIT License (LICENSE).
+Upstream materials remain under the Apache License, Version 2.0 (LICENSES/Apache-2.0.txt).
+The transformer applies prominent macOS portability changes
 to the files listed in UPSTREAM.md and creates docs/MACOS.md.
 
 Upstream NOTICE follows:

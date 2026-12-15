@@ -272,7 +272,7 @@ Die Entscheidung, die sich wirklich stellt, ist deshalb eine andere:
 | Qualität | die des veröffentlichten Checkpoints: der Trunk wird verlustfrei gestreamt und nicht nachquantisiert, die Experten liegen im Checkpoint ohnehin schon als MXFP4 vor | die des kleineren Modells, zusätzlich um den Quantisierungsfehler verschoben |
 | Qualität, belegt durch | Upstream-README zu MXFP4 im ausgelieferten Checkpoint und Upstream-Roadmap, Abschnitt *Explicitly not planned*: nachträgliches int4 misst rund 17 % mittleren relativen Gewichtsfehler auf den K3-Attention-Tensoren, int8 rund 1 %, deshalb wird der Trunk nicht angefasst | nichts aus diesem Repo; hier ist nie ein MLX-Modell gelaufen |
 | brauchbar für | Batch, Offline-Auswertung, ein Modell dieser Größe überhaupt laufen sehen | interaktive Nutzung |
-| Lizenz | Apache 2.0 für den Code des Upstream und dieses Ports, die Gewichte haben ihre eigene | hängt am jeweiligen Modell |
+| Lizenz | MIT für eigene Portierungen, Apache 2.0 für übernommenen Code, separate Bedingungen für die Gewichte | hängt am jeweiligen Modell |
 
 Drei Fragen entscheiden das in der Praxis, in dieser Reihenfolge:
 
@@ -346,3 +346,7 @@ Referenzplattform nicht beschädigt, und mehr lässt sich ohne einen Build der E
 einem Mac nicht behaupten. Die Darwin-spezifischen Zweige selbst wurden nie ausgeführt,
 nur übersetzt und gelesen. Was dieser Prüfstand abdeckt und was nicht, steht Punkt für
 Punkt in [VALIDATION.md](VALIDATION.md).
+
+## Lizenz
+
+Privates Forschungs- und Schulungsprojekt. Für eigene Beiträge zum macOS-Port gilt die [MIT-Lizenz](LICENSE). Übernommene Bestandteile von kimi-k3-in-c bleiben unter der [Apache License 2.0](LICENSES/Apache-2.0.txt). [NOTICE](NOTICE) dokumentiert Herkunft und Änderungen. Für Modellgewichte gelten die Bedingungen der jeweiligen Anbieter.
